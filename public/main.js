@@ -5,7 +5,6 @@ const socketUrls = [
       "http://192.168.0.180:3000",
       "http://192.168.43.219:3000", //wp-360
       "http://192.168.0.139:3000",
-      
 ];
 var socket = null;
 var currentSocketUrlIndex = 0;
