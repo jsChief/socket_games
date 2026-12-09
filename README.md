@@ -29,10 +29,9 @@ Before you begin, ensure you have the following installed on your system:
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-github-repo-url>
+    git clone <https://github.com/jsChief/socket_games.git>
     cd socket_games
     ```
-    *(Replace `<your-github-repo-url>` with the actual URL of your GitHub repository.)*
 
 2.  **Install dependencies:**
     ```bash
@@ -64,10 +63,6 @@ Before you begin, ensure you have the following installed on your system:
 4.  **Moderation Commands:**
     For details on available moderation commands and administrative features, please refer to the `admin` related files within the project.
 
-## Configuration
-
-Specific configuration options and settings can be found within the project's configuration files. Please examine the relevant files in the project for details on how to customize aspects of the server or game.
-
 ## Contributing
 
 We welcome contributions to Socket Games! If you'd like to help improve the project, you can:
@@ -78,10 +73,11 @@ We welcome contributions to Socket Games! If you'd like to help improve the proj
 
 ## License
 
-This project is not currently under any specific open-source license.
+MIT
 
-**Recommendation:** To make your project accessible and encourage contributions, consider choosing an open-source license like MIT, Apache 2.0, or GPL. You can learn more and choose a license at [choosealicense.com](https://choosealicense.com/).
 
 ## Demo / Screenshots
 
-*(No visuals are available at this time. Consider adding screenshots or a GIF of the gameplay once available.)*
+<img width="1111" height="488" alt="Screenshot 2026-12-09 163528" src="https://github.com/user-attachments/assets/14e44a40-5136-4030-947c-87d7a49784f0" />
+<img width="1109" height="563" alt="screencapture-localhost-3001-2026-12-09-16_31_47" src="https://github.com/user-attachments/assets/46811c55-50b2-4050-9cb4-98fa4c92e0d3" />
+
